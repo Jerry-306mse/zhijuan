@@ -1,0 +1,19 @@
+[Unit]
+Description=Zhijuan no-login grading service
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+User=zhijuan
+Group=zhijuan
+EnvironmentFile=/etc/zhijuan/service.env
+ExecStart=/opt/zhijuan/zhijuan-server
+Restart=on-failure
+StateDirectory=zhijuan
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+[Install]
+WantedBy=multi-user.target

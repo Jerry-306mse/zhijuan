@@ -1,0 +1,10 @@
+/release-user/
+/release-server/
+/deployment/service.env
+*.env
+!*.env.example
+usage.json
+Zhijuan-crash.txt
+Zhijuan-startup-error.txt
+.DS_Store
+Thumbs.db
