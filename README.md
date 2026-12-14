@@ -1,5 +1,11 @@
 知卷 V0.9.3 免授权版（源码与构建说明）
 
+> **下载 Windows 客户端**：[Zhijuan.exe（64 位，5.8 MB）](https://github.com/Jerry-306mse/zhijuan/releases/download/v0.9.3/Zhijuan.exe)　·　[Zhijuan_x86.exe（32 位，5.5 MB）](https://github.com/Jerry-306mse/zhijuan/releases/download/v0.9.3/Zhijuan_x86.exe)
+>
+> **Linux 服务端**：[zhijuan-server（5.8 MB）](https://github.com/Jerry-306mse/zhijuan/releases/download/v0.9.3/zhijuan-server)　·　**校验文件**：[SHA256SUMS](https://github.com/Jerry-306mse/zhijuan/releases/download/v0.9.3/SHA256SUMS)
+>
+> 全部产物见 [Releases v0.9.3](../../releases/tag/v0.9.3)。
+
 本版本按“无登录、无授权码、无订阅校验”方式构建：打开软件即可使用，不需要账号、邮箱验证码、授权码或设备绑定。客户端保留统一 API 架构：普通教师只填写管理员提供的 HTTPS 阅卷服务地址；视觉模型供应商、模型名称和 API Key 均由管理员在服务端配置，不进入 EXE。
 
 ## 仓库结构
@@ -18,7 +24,7 @@
 
 ## 获取可执行文件
 
-仓库不提交二进制。构建产物请从 **Releases** 下载，或本地执行：
+仓库不提交二进制，构建产物请从上方链接或 **Releases** 下载，也可本地执行：
 
 ```sh
 sh build-noauth.sh   # 需要 Go 1.23.2+
